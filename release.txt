@@ -1,0 +1,287 @@
+=============================================================================
+CHROME WEB STORE SUBMISSION GUIDE - CHILL WHILE WORKING EXTENSION
+=============================================================================
+
+VERSION: [FILL: e.g., 1.0.0]
+RELEASE DATE: [FILL: YYYY-MM-DD]
+
+=============================================================================
+1. STORE LISTING INFORMATION
+=============================================================================
+
+--- Extension Name ---
+Chill While Working - YouTube Picture-in-Picture
+
+--- Short Description (132 characters max) ---
+Watch YouTube videos in a floating mini window while you work. Enhanced PiP controls, customizable size & position, no distractions.
+
+--- Detailed Description (max 16,000 characters) ---
+Chill While Working enhances your productivity by letting you watch YouTube videos in a minimal, distraction-free popup window with advanced Picture-in-Picture controls.
+
+KEY FEATURES:
+? Customizable floating window (size & position)
+? One-click Picture-in-Picture mode
+? Ad skip functionality for uninterrupted viewing
+? Watch history with easy replay
+? Dark/Light theme support
+? Minimal UI - focus on content
+? Auto-play next video option
+? Quick "Add to Chill List" from any YouTube page
+
+HOW TO USE:
+1. Click the extension icon to open the side panel
+2. Configure your preferred window size and position
+3. Paste a YouTube URL or select from your history
+4. Click "Play" to open the video in a minimal popup
+5. Use "Let's Chill" button to activate PiP mode
+6. Use "Skip Ad" button to bypass advertisements
+
+PRIVACY & PERMISSIONS:
+- Works only on YouTube domains
+- Stores settings and history locally on your device
+- No data collection or external servers
+- No tracking or analytics
+- Open source and transparent
+
+Perfect for multitaskers, students, professionals, or anyone who wants to enjoy YouTube content while staying productive.
+
+--- Category ---
+[SELECT: Productivity]
+
+--- Language ---
+[SELECT: English]
+
+--- Privacy Practice Disclosure ---
+[FILL based on your data handling - see section 3 below]
+
+=============================================================================
+2. VISUAL ASSETS REQUIREMENTS
+=============================================================================
+
+[ACTION REQUIRED: Create and upload these images]
+
+--- Small Tile Icon ---
+Size: 128x128 pixels
+Format: PNG
+Status: [FILL: ? Ready / ? Need to create]
+
+--- Promotional Images (at least 1 required) ---
+1. Small promo tile: 440x280 pixels (PNG/JPG)
+   Status: [FILL: ? Ready / ? Need to create]
+
+2. Large promo tile: 920x680 pixels (PNG/JPG) [RECOMMENDED]
+   Status: [FILL: ? Ready / ? Need to create]
+
+3. Marquee promo tile: 1400x560 pixels (PNG/JPG) [OPTIONAL]
+   Status: [FILL: ? Ready / ? Need to create]
+
+--- Screenshots (at least 1 required, max 5 recommended) ---
+Size: 1280x800 or 640x400 pixels
+Format: PNG/JPG
+
+Screenshot suggestions:
+1. Side panel showing configuration options
+2. YouTube video in popup window with PiP controls
+3. History panel with saved videos
+4. Theme toggle (dark/light mode comparison)
+5. "Add to Chill List" button on YouTube page
+
+Status: [FILL: Number of screenshots ready: __/5]
+
+=============================================================================
+3. PRIVACY PRACTICES (Critical for Approval)
+=============================================================================
+
+[REQUIRED: Fill out Chrome Web Store privacy questionnaire accurately]
+
+--- Does your extension handle personal or sensitive user data? ---
+Answer: NO
+
+Justification:
+- Extension only stores user preferences and YouTube URLs locally
+- No personally identifiable information collected
+- No data transmitted to external servers
+- All storage is local (chrome.storage.sync/local)
+
+--- Data Usage Declaration ---
+? User authentication data: NO
+? Personally identifiable information: NO
+? Website content: YES (YouTube URLs only, stored locally)
+? User activity: YES (Video watch history, stored locally, user can delete)
+? Location data: NO
+? Financial data: NO
+? Health data: NO
+? Communications: NO
+
+--- Privacy Policy URL ---
+[FILL: Required if handling any user data]
+Example: https://github.com/njndev/chill-while-working-extension/blob/main/PRIVACY.md
+Status: [FILL: ? Created / ? Need to create]
+
+=============================================================================
+4. PERMISSIONS JUSTIFICATION (For Review Team)
+=============================================================================
+
+This extension requests the following permissions:
+
+1. "tabs" Permission
+   Purpose: Manage popup windows for YouTube videos
+   User benefit: Open and control mini video windows
+
+2. "scripting" Permission
+   Purpose: Inject minimal UI styles into YouTube pages
+   User benefit: Clean, distraction-free video experience
+
+3. "storage" Permission
+   Purpose: Save user preferences and video history locally
+   User benefit: Remember settings and favorite videos
+
+4. "system.display" Permission
+   Purpose: Calculate optimal window positioning based on screen size
+   User benefit: Perfectly positioned floating windows
+
+5. "sidePanel" Permission
+   Purpose: Provide configuration interface
+   User benefit: Easy access to settings and controls
+
+6. "contextMenus" Permission
+   Purpose: Add "Add to Chill List" option to right-click menu
+   User benefit: Quick way to save videos for later
+
+7. Host Permissions (YouTube domains only)
+   Purpose: Interact with YouTube pages for enhanced functionality
+   User benefit: Seamless integration with YouTube
+
+=============================================================================
+5. SINGLE PURPOSE COMPLIANCE
+=============================================================================
+
+Primary Purpose Statement:
+"Enhance YouTube viewing experience with Picture-in-Picture functionality in a customizable floating window."
+
+How features serve this purpose:
+- Popup window creation: Core PiP functionality
+- Size/position controls: Customization for user workflow
+- History tracking: Quick access to frequently watched content
+- Ad skip: Uninterrupted viewing experience
+- Minimal UI injection: Distraction-free video focus
+
+=============================================================================
+6. PRE-SUBMISSION CHECKLIST
+=============================================================================
+
+Technical Requirements:
+? Manifest V3 compliant
+? No remote code execution
+? No obfuscated code
+? All permissions justified
+? Icons in correct sizes (16x16, 48x48, 128x128)
+? Extension tested in latest Chrome version
+? No console errors or warnings
+
+Content Requirements:
+? Store listing description is accurate
+? Screenshots show actual functionality
+? No misleading claims
+? No copyrighted content in promotional images
+? Privacy policy URL provided (if applicable)
+? Contact email for support [FILL: _______________]
+
+Policy Compliance:
+? No cryptocurrency mining
+? No spam or unwanted ads
+? No deceptive behavior
+? Respects user privacy
+? Single purpose clearly defined
+? Minimal permissions requested
+
+=============================================================================
+7. SUBMISSION FORM FIELDS
+=============================================================================
+
+--- Official URL ---
+[FILL: https://github.com/njndev/chill-while-working-extension]
+
+--- Support/Contact Email ---
+[FILL REQUIRED: your-email@example.com]
+
+--- Developer Information ---
+Publisher Name: [FILL: Your Name or Organization]
+Publisher Email: [FILL: your-email@example.com]
+Publisher Website: [FILL: Your website URL - optional]
+
+--- Pricing ---
+[SELECT: Free]
+
+--- Distribution ---
+[SELECT: Public]
+
+=============================================================================
+8. POTENTIAL REVIEW CONCERNS & RESPONSES
+=============================================================================
+
+Q: Why do you need scripting permission?
+A: To inject minimal CSS that hides YouTube UI elements (sidebar, comments) in popup windows, creating a focused viewing experience. No data collection occurs.
+
+Q: Why do you need tabs permission?
+A: To create and manage popup windows programmatically with specific dimensions and positions based on user preferences.
+
+Q: What data do you collect?
+A: No data is collected. User preferences (window size, position) and YouTube URLs are stored locally using Chrome's storage API and never leave the user's device.
+
+Q: How does ad skipping work?
+A: The extension automates clicking the "Skip Ad" button that YouTube already provides, similar to how a user would manually click it.
+
+=============================================================================
+9. POST-SUBMISSION NOTES
+=============================================================================
+
+Average Review Time: 1-3 business days (can take longer)
+
+If Rejected:
+? Read rejection reason carefully
+? Address specific concerns mentioned
+? Update code/description as needed
+? Resubmit with clear explanation of changes
+
+After Approval:
+? Monitor reviews and ratings
+? Respond to user feedback
+? Plan updates based on user needs
+? Keep extension compliant with policy updates
+
+=============================================================================
+10. TESTING CHECKLIST BEFORE SUBMISSION
+=============================================================================
+
+? Install extension in Chrome via developer mode
+? Test all side panel controls (Play, Stop, Save Settings)
+? Test window positioning for all 4 positions
+? Test window size customization (min/max values)
+? Test "Add to Chill List" button on YouTube pages
+? Test context menu "Add to Chill List" option
+? Test history playback
+? Test history deletion
+? Test theme toggle (dark/light)
+? Test "Let's Chill" PiP activation
+? Test "Skip Ad" functionality
+? Test with various YouTube URL formats (watch, shorts, live, playlists)
+? Test settings persistence after browser restart
+? Verify no console errors in background service worker
+? Verify no console errors in side panel
+? Verify no console errors in content scripts
+
+=============================================================================
+FINAL NOTES
+=============================================================================
+
+? Be honest and transparent in your submission
+? Provide clear, accurate descriptions
+? Justify all permissions with user benefits
+? Ensure privacy policy matches actual data handling
+? Test thoroughly before submitting
+? Respond promptly to any reviewer questions
+
+Good luck with your submission!
+
+=============================================================================

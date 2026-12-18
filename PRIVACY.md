@@ -1,6 +1,6 @@
 # Privacy Policy for Chill While Working - YouTube Picture-in-Picture Extension
 
-**Last Updated:** [INSERT DATE]
+**Last Updated:** Monday January 5, 2026
 
 ## Overview
 
@@ -127,7 +127,7 @@ https://github.com/njndev/chill-while-working-extension
 
 If you have questions or concerns about this privacy policy or the extension's data practices, please contact:
 
-- **Email**: [INSERT YOUR CONTACT EMAIL]
+- **Email**: njndev.forwork@gmail.com
 - **GitHub Issues**: https://github.com/njndev/chill-while-working-extension/issues
 
 ## Your Consent
